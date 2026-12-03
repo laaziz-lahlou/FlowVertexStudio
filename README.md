@@ -1,0 +1,1 @@
+FlowVertex Studio is an extensible, web-based platform for network traffic analysis, network observability, AI-driven cybersecurity, intrusion detection engineering, performance benchmarking, reproducible scientific experimentation, and interactive education, powered by the FlowVertex Rust framework.
