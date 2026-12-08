@@ -23,3 +23,6 @@ The platform is guided by six fundamental principles: **performance, modularity,
 FlowVertex Studio is currently under active development (a first glimpse is provided bellow), with existing backend capabilities and experimental graphical workspaces being progressively integrated and extended.
 
 ![alt text](https://github.com/laaziz-lahlou/FlowVertexStudio/blob/main/FlowVertexStudio.png)
+
+**In memory of **
+my father (Lahlou Abdelhakem) and grand-mother (Meziane Saadia).
