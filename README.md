@@ -25,4 +25,6 @@ FlowVertex Studio is currently under active development (a first glimpse is prov
 ![alt text](https://github.com/laaziz-lahlou/FlowVertexStudio/blob/main/FlowVertexStudio.png)
 
 
-**Dedication** In memory of my father (Lahlou Abdelhakem) and my grand-mother (Meziane Saadia).
+**Dedication.** 
+
+In memory of my father (Lahlou Abdelhakem) and my grand-mother (Meziane Saadia).
